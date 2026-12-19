@@ -1,0 +1,19 @@
+{
+  "referenceWidth": 0,
+  "referenceHeight": 0,
+  "version": 1,
+  "templates": [
+    { "name": "attack_button", "label": "زر الهجوم", "threshold": 0.78, "width": 0, "height": 0, "roi": null, "calibrated": false },
+    { "name": "find_match_button", "label": "زر البحث عن مباراة", "threshold": 0.78, "width": 0, "height": 0, "roi": null, "calibrated": false },
+    { "name": "next_button", "label": "زر التالي (Next)", "threshold": 0.78, "width": 0, "height": 0, "roi": null, "calibrated": false },
+    { "name": "return_home_button", "label": "زر العودة للقرية", "threshold": 0.78, "width": 0, "height": 0, "roi": null, "calibrated": false },
+    { "name": "end_battle_button", "label": "زر إنهاء المعركة", "threshold": 0.78, "width": 0, "height": 0, "roi": null, "calibrated": false },
+    { "name": "confirm_button", "label": "زر تأكيد", "threshold": 0.78, "width": 0, "height": 0, "roi": null, "calibrated": false },
+    { "name": "gold_icon", "label": "أيقونة الذهب", "threshold": 0.75, "width": 0, "height": 0, "roi": null, "calibrated": false },
+    { "name": "elixir_icon", "label": "أيقونة الإكسير", "threshold": 0.75, "width": 0, "height": 0, "roi": null, "calibrated": false },
+    { "name": "dark_icon", "label": "أيقونة الدارك", "threshold": 0.75, "width": 0, "height": 0, "roi": null, "calibrated": false },
+    { "name": "collect_bubble", "label": "علامة جمع الموارد", "threshold": 0.72, "width": 0, "height": 0, "roi": null, "calibrated": false },
+    { "name": "train_button", "label": "زر التدريب", "threshold": 0.76, "width": 0, "height": 0, "roi": null, "calibrated": false },
+    { "name": "request_troops_button", "label": "زر طلب القوات", "threshold": 0.76, "width": 0, "height": 0, "roi": null, "calibrated": false }
+  ]
+}

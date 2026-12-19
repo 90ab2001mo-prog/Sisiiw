@@ -1,0 +1,6 @@
+{
+  "name": "ClanPilot",
+  "description": "أتمتة محلية بالكامل للعبة Clash of Clans عبر MediaProjection وAccessibilityService مع مطابقة قوالب Kotlin خالصة وآلة حالات صريحة ومعايرة مباشرة على الجهاز.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

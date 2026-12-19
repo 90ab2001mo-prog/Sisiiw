@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">ClanPilot</string>
+    <string name="calibration_title">معايرة القوالب</string>
+    <string name="accessibility_service_label">ClanPilot Touch Automation</string>
+    <string name="accessibility_service_description">يُستخدم لإرسال نقرات وسحب داخل Clash of Clans وعرض زر إيقاف عائم فوري. لا يتم إرسال أي بيانات خارج الجهاز.</string>
+    <string name="notification_channel_capture">تصوير الشاشة المحلي</string>
+    <string name="notification_channel_capture_desc">إشعار مستمر أثناء التقاط الشاشة لتحليل القوالب محليًا</string>
+    <string name="notification_capture_title">ClanPilot يعمل محليًا</string>
+    <string name="notification_capture_text">التقاط الشاشة نشط لتحليل اللعبة على الجهاز فقط</string>
+    <string name="action_stop">إيقاف فوري</string>
+
+    <string name="nav_control">التحكم</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="nav_templates">القوالب</string>
+    <string name="nav_logs">السجل</string>
+
+    <string name="status_running">نشط</string>
+    <string name="status_stopped">متوقف</string>
+    <string name="status_break">استراحة بشرية</string>
+    <string name="btn_start_bot">تشغيل البوت</string>
+    <string name="btn_stop_bot">إيقاف البوت</string>
+    <string name="btn_grant_accessibility">تفعيل إمكانية الوصول</string>
+    <string name="btn_grant_projection">منح تصوير الشاشة</string>
+    <string name="btn_stop_projection">إيقاف تصوير الشاشة</string>
+    <string name="btn_open_calibration">فتح شاشة المعايرة</string>
+    <string name="btn_save_template">حفظ القالب</string>
+    <string name="btn_test_match">اختبار المطابقة</string>
+    <string name="btn_refresh_frame">تحديث اللقطة</string>
+    <string name="btn_clear_logs">مسح السجل</string>
+    <string name="btn_reset_settings">إعادة الافتراضي</string>
+    <string name="resolution_warning">تحذير: دقة الشاشة الحالية (%1$dx%2$d) تختلف عن دقة المعايرة (%3$dx%4$d). أعد المعايرة حتى لا تنهار مطابقة القوالب.</string>
+</resources>
